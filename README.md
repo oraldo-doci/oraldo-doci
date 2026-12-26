@@ -1,5 +1,7 @@
 ![Oraldo Doci. Software Engineer in Milan, Italy.](banner.png)
 
+Architecture photo by [David Salamanca](https://unsplash.com/photos/lUPL-4C8DLk), used under the [Unsplash License](https://unsplash.com/license).
+
 I build accessible web applications at **NTT DATA**, where I work with React, TypeScript, and micro-frontends. I’m particularly interested in making complex workflows easier to use and testing the paths people rely on.
 
 [Portfolio and CV](https://oraldo-doci.github.io/) · [LinkedIn](https://it.linkedin.com/in/oraldo-doci) · [Work GitHub](https://github.com/OraldoDoci)
